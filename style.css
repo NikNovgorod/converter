@@ -53,3 +53,26 @@ h1 {
 .form-control {
   padding: 5px !important;
 }
+
+body {
+  background: -webkit-linear-gradient(
+    0deg,
+    rgb(43, 54, 52),
+    rgb(189, 243, 116),
+    rgb(245, 176, 160)
+  );
+  background: -moz-linear-gradient(
+    0deg,
+    rgb(43, 54, 52),
+    rgb(189, 243, 116),
+    rgb(245, 176, 160)
+  );
+  background: linear-gradient(
+    0deg,
+    rgb(43, 54, 52),
+    rgb(189, 243, 116),
+    rgb(245, 176, 160)
+  );
+
+  background-repeat: no-repeat;
+}
