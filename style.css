@@ -17,6 +17,7 @@
 }
 
 .course-item {
+  color: black;
 }
 .course-item-title {
   font-weight: 600;
@@ -28,11 +29,11 @@
 }
 
 .course-item-value.top {
-  color: rgb(255, 51, 51);
+  color: rgb(42, 15, 15);
 }
 
 .course-item-value.bottom {
-  color: rgb(19, 189, 61);
+  color: rgb(56, 19, 189);
 }
 
 h1 {
@@ -90,3 +91,4 @@ body {
   min-height: 100vh;
   color: black;
 }
+
