@@ -1,3 +1,16 @@
+.card {
+  background-color: transparent !important;
+}
+
+.col-12 {
+  border: 1px solid white;
+  border-radius: 10px;
+}
+
+.col {
+  color: #fff;
+}
+
 .courses {
   display: flex;
   margin-bottom: 15px;
@@ -17,10 +30,13 @@
 }
 
 .course-item {
-  color: black;
+  color: #fff;
+
+  font-weight: 700;
+  font-size: 16px;
 }
 .course-item-title {
-  font-weight: 600;
+  font-weight: 700;
   font-size: 16px;
 }
 .course-item-value {
@@ -29,11 +45,11 @@
 }
 
 .course-item-value.top {
-  color: rgb(42, 15, 15);
+  color: rgb(99, 235, 84);
 }
 
 .course-item-value.bottom {
-  color: rgb(56, 19, 189);
+  color: rgb(172, 152, 242);
 }
 
 h1 {
@@ -41,14 +57,16 @@ h1 {
   -webkit-background-clip: text;
   background-image: linear-gradient(
     165deg,
-    rgb(235, 227, 82),
-    cyan,
-    rgb(42, 31, 64)
+    rgb(243, 238, 184),
+    rgb(163, 159, 232),
+    rgb(198, 244, 197)
   );
 }
 
 .card-body {
   padding: 5px !important;
+
+  border: 1px solid white;
 }
 
 .form-control {
@@ -78,10 +96,6 @@ body {
   background-repeat: no-repeat;
 }
 
-.card {
-  opacity: 0.7;
-}
-
 .container {
   font-family: "Roboto", sans-serif;
   background: url(./img/4.jpg) no-repeat;
@@ -91,4 +105,3 @@ body {
   min-height: 100vh;
   color: black;
 }
-
